@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoonClan RPG Beta</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>MoonClan RPG Beta</h1>
+    </header>
+
+    <main>
+        <section id="cat-maker">
+            <h2>Cat Creator</h2>
+
+            <label>Base Color:</label>
+            <select id="baseColor">
+                <option value="gray">Gray</option>
+                <option value="black">Black</option>
+                <option value="ginger">Ginger</option>
+                <option value="white">White</option>
+            </select>
+
+            <label>Pattern:</label>
+            <select id="pattern">
+                <option value="none">None</option>
+                <option value="tabby">Tabby</option>
+                <option value="spotted">Spotted</option>
+                <option value="tuxedo">Tuxedo</option>
+            </select>
+
+            <button id="renderButton">Render Cat</button>
+
+            <div id="catPreview">
+                <img id="catImage" src="" alt="Cat Preview">
+            </div>
+        </section>
+
+        <section id="map-section">
+            <h2>Territory Map</h2>
+            <img src="images/map.png" alt="Map" id="mapImage" />
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
